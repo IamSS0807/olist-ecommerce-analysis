@@ -20,7 +20,6 @@ Olist connects small businesses across Brazil to major marketplaces. Leadership 
 
 • Deduplication & Grain Control (Python):
 	• Deduplicated order_reviews from 99,224 to 98,673 rows (retaining the latest review per order_id) to prevent revenue double-counting during SQL joins.
-	
 	• Used customer_unique_id (96,096 unique buyers) rather than customer_id (99,441 order-specific IDs) to accurately measure repeat purchases.
 	
 • Feature Engineering: Created delivery_days, delay_days (actual vs. estimated delivery), and delivery_status (On-Time vs. Late), and mapped 610 null categories plus 2 untranslated Portuguese categories (pc_gamer, portateis_cozinha_e_preparadores_de_alimentos)
