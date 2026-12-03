@@ -24,15 +24,10 @@ Olist connects small businesses across Brazil to major marketplaces. Leadership 
 
 
 # 4. Key Findings & Executive Summary
+An end-to-end analysis of 99,441 Olist e-commerce orders (2016–2018) reveals a high-fulfillment marketplace generating R$ 15.42M in gross revenue across 96,478 delivered orders (97.02% fulfillment rate) at an Average Order Value (AOV) of R$ 159.83, heavily supported by multi-installment credit card purchases. While overall operational performance appears strong—with a 93.22% on-time delivery rate and a 4.16 / 5.00 average customer review score—deeper cohort and logistics analysis uncovers two critical threats to long-term growth:
+• Shipping Delays Drive Severe Satisfaction Drops: Although only 6.78% of delivered orders arrived past their estimated delivery date, late deliveries cause average customer ratings to plummet from 4.29 stars (on-time) to 2.27 stars (late)—a 2.02-star drop driven primarily by long-haul regional bottlenecks in northern and northeastern states (AL, MA, SE, PI), where late rates reach 18%–22%.
+• Critical Customer Retention Gap: Across 96,096 unique buyers, 96.9% purchased only once (a 3.1% repeat purchase rate), demonstrating that while Olist acquires customers effectively, post-purchase engagement and regional delivery reliability must improve to capture recurring lifetime value.
 
-<img width="492" height="196" alt="image" src="https://github.com/user-attachments/assets/006ceb23-25b8-424f-a596-5392c3d3623f" />
 
-
-# 5. Deep-Dive Insights
-
-1. Shipping Delays Destroy Customer Satisfaction: On-time orders average 4.29 stars, whereas late orders plummet to 2.27 stars—a 2.02-star drop that accounts for the vast majority of 1-star reviews.
-2. Severe Regional Logistics Bottlenecks: While southeastern hubs like São Paulo (SP) achieve ~94%+ on-time delivery in under 9 days, northern and northeastern states (AL, MA, SE, PI) suffer 18%–22% late-delivery rates and average transit times exceeding 20 days.
-3. Low Repeat Purchase Retention (~3.1%): Out of 96,096 unique customers, roughly 96.9% are one-time buyers, indicating minimal post-purchase retention marketing.
-4. Installment Payments Drive Higher Basket Sizes: Credit cards account for ~74% of transaction volume, with multi-installment orders yielding significantly higher AOV than single-payment boleto or voucher transactions.
 
 
